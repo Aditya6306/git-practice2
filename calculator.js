@@ -10,3 +10,14 @@ function multiply(a, b) {
 }
 
 console.log(multiply(5, 4));
+
+
+function divide(a, b) {
+    if (b === 0) {
+        return "Cannot divide by zero";
+    }
+
+    return a / b;
+}
+
+console.log(divide(20, 5));
